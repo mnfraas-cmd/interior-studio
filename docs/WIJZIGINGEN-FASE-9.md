@@ -28,3 +28,7 @@ Interior Studio werkt nu ook als website met een vaste URL. Je hebt geen install
 - De lokale modus (artifact, `npm run dev`) werkt zoals in fase 8.
 - Het `.istudio`-formaat voor één project.
 - Alle functies werken zonder AI-sleutel.
+
+## Na oplevering (29 december 2026)
+
+- **Material Studio, ander materiaal:** bij een foto met vrijwel geen detail bleef **Volgende** in stap 2 grijs, zonder uitleg. Nu staat de reden in stap 2 zelf, en met **Toch deze foto gebruiken** ga je verder. Een oude AI-melding verdwijnt zodra je naar een andere stap gaat.

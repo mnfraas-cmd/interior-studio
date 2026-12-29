@@ -87,6 +87,7 @@ function Studio() {
   const [fetched, setFetched] = useState<MaterialLinkResult | null>(null);
   const [busy, setBusy] = useState('');
   const [error, setError] = useState('');
+  const [acceptFlat, setAcceptFlat] = useState(false);
   const [ai, setAi] = useState<MaterialRecognition | null>(null);
   const [aiApplied, setAiApplied] = useState(false);
 
@@ -271,7 +272,7 @@ function Studio() {
     );
   }
 
-  const canNext = [!!source, !!W && !!category && !tooFlat, !!processed && !!stored, !!draft][step];
+  const canNext = [!!source, !!W && !!category && (!tooFlat || acceptFlat), !!processed && !!stored, !!draft][step];
 
   return (
     <Dialog
@@ -294,12 +295,12 @@ function Studio() {
             </span>
           )}
           {step > 0 && (
-            <button type="button" className="btn" onClick={() => setStep(step - 1)}>
+            <button type="button" className="btn" onClick={() => { setError(''); setStep(step - 1); }}>
               Vorige
             </button>
           )}
           {step < 3 && (
-            <button type="button" className="btn primary" disabled={!canNext} onClick={() => setStep(step + 1)} data-testid="mstudio-next">
+            <button type="button" className="btn primary" disabled={!canNext} onClick={() => { setError(''); setStep(step + 1); }} data-testid="mstudio-next">
               Volgende
             </button>
           )}
@@ -415,6 +416,15 @@ function Studio() {
               <input inputMode="decimal" value={width} onChange={(e) => setWidth(e.target.value)} placeholder="bijv. 30" aria-label="Werkelijke breedte van het getoonde stuk in cm" />
             </div>
             <p className="muted small">Meet hoe breed het stuk materiaal op de foto in werkelijkheid is. Zonder deze maat kan het niet op ware grootte worden getoond; er wordt geen maat aangenomen.</p>
+            {!W && <p className="warn-note small">Vul de werkelijke breedte in om verder te gaan.</p>}
+            {tooFlat && (
+              <div className="warn-note small" data-testid="mstudio-flat">
+                <p>Deze foto heeft vrijwel geen detail (egaal, wazig of overbelicht), dus de textuur wordt vlak. Een scherpere foto bij gelijkmatig licht werkt beter.</p>
+                <label className="check-row">
+                  <input type="checkbox" checked={acceptFlat} onChange={(e) => setAcceptFlat(e.target.checked)} /> Toch deze foto gebruiken
+                </label>
+              </div>
+            )}
             <div className="field-row">
               <label>Glans</label>
               <select value={gloss} onChange={(e) => setGloss(e.target.value as Gloss | '')} aria-label="Glans">
