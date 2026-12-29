@@ -1,0 +1,29 @@
+/* Fase 9: online versie (inloggen, account, opslag) */
+.login-screen { height: 100%; display: grid; place-items: center; background: radial-gradient(1200px 600px at 20% 10%, #2a2622 0%, var(--chrome-900) 60%); overflow: auto; padding: 24px; }
+.login-card { width: 400px; max-width: 100%; background: var(--chrome-800); border: 1px solid var(--chrome-600); border-radius: 12px; padding: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+.login-brand { display: flex; gap: 12px; align-items: center; margin-bottom: 18px; }
+.login-brand h1 { margin: 0; font-size: 20px; font-weight: 650; letter-spacing: .2px; }
+.login-brand p { margin: 2px 0 0; }
+.login-logo { width: 38px; height: 38px; border-radius: 9px; background: linear-gradient(135deg, var(--accent) 0 50%, #8a6a45 50% 100%); box-shadow: inset 0 0 0 2px rgba(255,255,255,.08); }
+.login-form { display: flex; flex-direction: column; gap: 12px; }
+.login-form h2 { margin: 0 0 2px; font-size: 15px; font-weight: 600; }
+.login-form label { display: flex; flex-direction: column; gap: 5px; color: var(--chrome-muted); font-size: 12px; }
+.login-form .input { height: 34px; font-size: 13.5px; }
+.btn.wide { width: 100%; justify-content: center; height: 36px; font-size: 13px; }
+.link-btn { background: none; border: 0; color: var(--accent-strong); cursor: pointer; padding: 2px 0; font-size: 12px; align-self: flex-start; }
+.link-btn:hover { text-decoration: underline; }
+.login-foot { margin: 18px 0 0; text-align: center; }
+.login-codes ol { columns: 2; padding-left: 22px; margin: 10px 0; }
+.login-codes code { font-family: var(--mono); font-size: 13px; letter-spacing: .5px; }
+.login-codes .check { margin: 10px 0; display: flex; gap: 6px; align-items: center; }
+.relogin-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: grid; place-items: center; z-index: 9000; }
+.relogin-backdrop .login-card { width: 380px; }
+.account-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.account-grid section { border: 1px solid var(--chrome-600); border-radius: 8px; padding: 12px 14px; }
+.account-grid h4 { margin: 0 0 8px; font-size: 13px; }
+.account-grid .mb-row { flex-wrap: wrap; }
+.version-list, .trash-list { list-style: none; margin: 6px 0; padding: 0; max-height: 220px; overflow: auto; }
+.version-list li, .trash-list li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--chrome-700); }
+.storage-bar { height: 8px; border-radius: 4px; background: var(--chrome-700); overflow: hidden; margin: 6px 0; }
+.storage-bar span { display: block; height: 100%; background: var(--accent); }
+.progress-line { font-variant-numeric: tabular-nums; }

@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "stap": "1a. Zonder inloggen geen toegang tot projecten",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "stap": "1. Account aangemaakt en ingelogd (10 herstelcodes)",
+      "ok": true,
+      "detail": "['9UF7-BXNA-2DS4', 'XHHE-FTSG-CAHU']"
+    },
+    {
+      "stap": "AI-sleutels versleuteld op de server, niet in de browser",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "2. Bestaand woningproject geïmporteerd en online opgeslagen",
+      "ok": true,
+      "detail": "[{'id': 'project-testwoning', 'name': 'Testwoning fase 6 ingericht', 'updatedAt': '2026-12-29T18:45:36.508Z'}]"
+    },
+    {
+      "stap": "4. Originele materialen en texturen behouden (alle bestanden online, zelfde aantal als in het bestand)",
+      "ok": true,
+      "detail": "9 van 9; materialen in project: 5"
+    },
+    {
+      "stap": "3. 3D-model (GLB) geüpload naar de online opslag, byte voor byte gelijk",
+      "ok": true,
+      "detail": "166832 / 166832"
+    },
+    {
+      "stap": "6. Product in de woning geplaatst en automatisch online opgeslagen",
+      "ok": true,
+      "detail": "[{'id': 'furniture_7962bf8b', 'type': 'furniture', 'name': 'Testbank Rondo 6-zits velvet bruin', 'floorId': 'f1', 'productId': 'product_03d885e6', 'position': {'x': 2.8, 'z': 2.8}, 'elevation': 0, 'rotation': 0, 'width': 2.2, 'depth': 0.9, 'height': 0.82, 'sizeLocked': True, 'slotOverrides': {}}]"
+    },
+    {
+      "stap": "5. PVC-vloer gegenereerd (bibliotheek en textuur online) en in de keuken gelegd",
+      "ok": true,
+      "detail": "pvc-staal"
+    },
+    {
+      "stap": "7. Behang op ware grootte (rol 52 cm, rapport 64 cm) op een wand gezet en online opgeslagen",
+      "ok": true,
+      "detail": "“Testbehang Ringen 0042” toegepast op w-zuid (linkerzijde)."
+    },
+    {
+      "stap": "8. Render gemaakt (grafische kaart van de eigen computer) en online in het project bewaard",
+      "ok": true,
+      "detail": "Woonkamer naar de ramen · Hoofdontwerp"
+    },
+    {
+      "stap": "9. AI-koppelingen werken online (voorstel ontvangen en gecontroleerd, gebruik geregistreerd)",
+      "ok": true,
+      "detail": "5 acties, 1 registraties"
+    },
+    {
+      "stap": "10. Automatisch opgeslagen binnen enkele seconden na een wijziging",
+      "ok": true,
+      "detail": "2026-12-29T18:46:13.027Z → 2026-12-29T18:46:15.258Z, x=5.1"
+    },
+    {
+      "stap": "11. Uitgelogd (geen toegang meer) en opnieuw ingelogd: project opent weer",
+      "ok": true,
+      "detail": "Testwoning fase 6 ingerichtHoofdontwerpVarianten beheren…"
+    },
+    {
+      "stap": "12. Op een andere computer: inloggen en verder werken aan hetzelfde project (bestanden van de server geladen)",
+      "ok": true,
+      "detail": "13 bestanden in de cache van computer B"
+    },
+    {
+      "stap": "Gelijktijdig op twee computers: keuze bij conflict, de andere versie blijft in de versiegeschiedenis",
+      "ok": true,
+      "detail": "x=5.3, versie van B bewaard: True"
+    },
+    {
+      "stap": "13. Geëxporteerd (.istudio en back-up zonder sleutels) en hersteld vanuit de back-up",
+      "ok": true,
+      "detail": "Teruggezet: 1 project(en), 1 producten, 2 materialen, 0 collecties, 24 bestanden."
+    },
+    {
+      "stap": "Wachtwoord herstellen met een herstelcode; andere sessies worden uitgelogd",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "stap": "Geen fouten in de pagina en geen CSP-meldingen",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": []
+}

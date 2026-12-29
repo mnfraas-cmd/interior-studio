@@ -1,0 +1,7 @@
+newmtl Hout
+Kd 1 1 1
+map_Kd hout.png
+
+newmtl Groen_lak
+Kd 0.2 0.45 0.3
+Ns 200

@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "stap": "1. Bestaand woningproject geopend",
+      "ok": true,
+      "detail": "['Testwoning fase 6 ingericht']"
+    },
+    {
+      "stap": "2. Webshoplink geïmporteerd",
+      "ok": true,
+      "detail": "Testbank Rondo 6-zits velvet bruin on Testmerk on TR-6000-BR on 8700000000017 on 320 on 176 on 74 on"
+    },
+    {
+      "stap": "3. Productgegevens met bron en foto's opgehaald",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "4. Origineel 3D-model gezocht (testpagina heeft er geen: eerlijk gemeld)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "5. AI-3D-model gemaakt via de (nagebootste) dienst en naar de echte maten gebracht",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "6. Werkelijke afmetingen gecontroleerd en bevestigd (320 × 176 × 74 cm)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "7. Meubel in de woning geplaatst met exacte maten en AI-label",
+      "ok": true,
+      "detail": "([{'id': 'furniture_66f15baf', 'type': 'furniture', 'name': 'Testbank Rondo 6-zits velvet bruin', 'floorId': 'f1', 'productId': 'product_f2738672', 'position': {'x': 2.8, 'z': 2.8}, 'elevation': 0, 'rotation': 0, 'width': 3.2, 'depth': 1.76, 'height': 0.74, 'sizeLocked': True, 'slotOverrides': {}}], 'ai')"
+    },
+    {
+      "stap": "8. Vloer vanuit PVC-staal: plankmaat exact, geschatte reliëfkaarten, in de keuken gelegd",
+      "ok": true,
+      "detail": "pvc-staal"
+    },
+    {
+      "stap": "9. Behang geïmporteerd met rol 52 cm, rapport 64 cm, verspringend (32 cm)",
+      "ok": true,
+      "detail": "('52', '64', 'offset')"
+    },
+    {
+      "stap": "10. Alternatief ontwerp met AI als nieuwe variant; geweigerde acties niet uitgevoerd",
+      "ok": true,
+      "detail": "AI: Leeshoek en rustiger vloer"
+    },
+    {
+      "stap": "11. Indeling gecontroleerd en handmatig aangepast (fauteuil x = 5,20 m)",
+      "ok": true,
+      "detail": "{'x': 5.2, 'z': 3.2}"
+    },
+    {
+      "stap": "12. Render met path tracing",
+      "ok": true,
+      "detail": "Path tracing · 640 × 360 px · 16 samples · 56,8 s · 0,7 MB (57 s)"
+    },
+    {
+      "stap": "13. AI-visualisatie via de (nagebootste) dienst, gelabeld als AI-bewerkt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "14. Voor/na naast elkaar vergeleken; maat voor ontwerpbehoud berekend",
+      "ok": true,
+      "detail": "gem. helderheidsverschil 3.7/255, overeenkomst vlakverdeling 100% (nagebootste dienst geeft de render terug, dus 100% is hier verwacht)"
+    },
+    {
+      "stap": "15. Alles opgeslagen en heropend: varianten, render + AI-beeld (gekoppeld), materialen; geen API-sleutels in het project",
+      "ok": true,
+      "detail": "{'varianten': ['Hoofdontwerp', 'AI: Leeshoek en rustiger vloer'], 'renders': [('Woonkamer naar de ramen · AI: Leeshoek en rustiger vloer', False), ('Woonkamer naar de ramen · AI: Leeshoek en rustiger vloer · AI-bewerkt (Strikt behoud)', True)], 'sleutel_in_project': False}"
+    },
+    {
+      "stap": "Geen fouten in de pagina",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": []
+}

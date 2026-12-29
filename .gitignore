@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+data/
+tests/browser/uitvoer/
+/a*.png
+.DS_Store

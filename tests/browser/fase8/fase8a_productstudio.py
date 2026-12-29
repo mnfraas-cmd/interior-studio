@@ -1,0 +1,81 @@
+import asyncio, re, json
+from playwright.async_api import async_playwright
+H = "/home/claude/interior-studio/tests/browser/"
+F8 = H + "fase8/"
+PAGE = open(F8 + "testwinkel_pagina.html", "rb").read()
+FEED = open(F8 + "testwinkel_feed.json", "rb").read()
+PHOTO1 = open(H + "fase7/foto-sofa-b9a58c.jpg", "rb").read()
+PHOTO2 = open(H + "fase7/foto-sofa-41556e.jpg", "rb").read()
+async def proxy(route):
+    url = route.request.url
+    target = re.search(r"url=([^&]+)", url).group(1)
+    from urllib.parse import unquote
+    t = unquote(target)
+    if t.endswith("testbank-rondo.js"):
+        return await route.fulfill(status=200, body=FEED, headers={"content-type": "application/json", "x-final-url": t})
+    if "rondo-1.jpg" in t or "rondo-2.jpg" in t:
+        return await route.fulfill(status=200, body=PHOTO1 if "rondo-1" in t else PHOTO2, headers={"content-type": "image/jpeg", "x-final-url": t})
+    if "testbank-rondo" in t:
+        return await route.fulfill(status=200, body=PAGE, headers={"content-type": "text/html; charset=utf-8", "x-final-url": t})
+    await route.fulfill(status=404, body="niet gevonden")
+async def main():
+    async with async_playwright() as p:
+        b = await p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
+        pg = await (await b.new_context(viewport={"width": 1440, "height": 900})).new_page()
+        errs = []
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        await pg.route("**/__product-proxy?*", proxy)
+        await pg.goto("http://localhost:4180/"); await pg.wait_for_timeout(1500)
+        await pg.get_by_role("button", name=re.compile("^AI-instellingen")).click()
+        await pg.wait_for_timeout(500)
+        await pg.screenshot(path="a1.png")
+        for prov, key in [("OpenAI", "sk-test-1111"), ("fal", "fal-test-2222")]:
+            await pg.get_by_label(f"API-sleutel {prov}").fill(key)
+            await pg.get_by_test_id(f"provider-{'openai' if prov=='OpenAI' else 'fal'}").get_by_role("button", name="Opslaan").click()
+            await pg.wait_for_timeout(400)
+            await pg.get_by_test_id(f"provider-{'openai' if prov=='OpenAI' else 'fal'}").get_by_role("button", name="Verbinding testen").click()
+            await pg.wait_for_timeout(600)
+        await pg.screenshot(path="a2.png")
+        await pg.get_by_role("tab", name="Modellen en kwaliteit").click() if await pg.get_by_role("tab", name="Modellen en kwaliteit").count() else await pg.get_by_role("button", name="Modellen en kwaliteit").click()
+        await pg.get_by_label("Dienst voor de assistent").select_option("openai")
+        await pg.wait_for_timeout(800)
+        await pg.wait_for_timeout(500)
+        await pg.get_by_label("Model voor de assistent").select_option("test-model")
+        await pg.get_by_role("radio", name=re.compile("TRELLIS.2")).check()
+        await pg.get_by_role("button", name=re.compile("Model controleren")).first.click()
+        await pg.wait_for_timeout(800)
+        await pg.screenshot(path="a3.png")
+        await pg.keyboard.press("Escape")
+        await pg.get_by_role("button", name="Producten", exact=True).click()
+        await pg.get_by_test_id("open-product-studio").click()
+        await pg.get_by_test_id("studio-url").fill("https://testwinkel.example/products/testbank-rondo")
+        await pg.get_by_test_id("studio-fetch").click()
+        await pg.wait_for_timeout(2500)
+        await pg.screenshot(path="a4.png")
+        for lab in ["Breedte (cm) bevestigd", "Diepte (cm) bevestigd", "Hoogte (cm) bevestigd", "Merk bevestigd"]:
+            await pg.get_by_label(lab).check()
+        await pg.get_by_test_id("studio-next").click()
+        await pg.wait_for_timeout(500)
+        await pg.screenshot(path="a5.png")
+        await pg.get_by_test_id("studio-generate").click()
+        await pg.wait_for_timeout(1500)
+        await pg.screenshot(path="a6.png")
+        await pg.get_by_test_id("consent-ok").click()
+        await pg.get_by_test_id("studio-approve").wait_for(timeout=60000)
+        await pg.wait_for_timeout(2000)
+        await pg.screenshot(path="a7.png")
+        await pg.get_by_test_id("studio-approve").check()
+        await pg.get_by_test_id("studio-save").click()
+        await pg.get_by_test_id("studio-place").wait_for(timeout=20000)
+        await pg.screenshot(path="a8.png")
+        await pg.get_by_test_id("studio-place").click()
+        await pg.wait_for_timeout(800)
+        box = await pg.locator("main.viewport canvas").bounding_box()
+        await pg.mouse.click(box["x"] + box["width"]*0.5, box["y"] + box["height"]*0.5)
+        await pg.wait_for_timeout(1500)
+        await pg.get_by_role("button", name="3D", exact=True).click()
+        await pg.wait_for_timeout(3000)
+        await pg.screenshot(path="a9.png")
+        print(errs)
+        await b.close()
+asyncio.run(main())

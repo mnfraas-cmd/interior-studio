@@ -1,0 +1,495 @@
+{
+ "schemaVersion": 5,
+ "id": "project-testwoning",
+ "name": "Testwoning fase 6",
+ "createdAt": "2026-12-29T10:00:00Z",
+ "updatedAt": "2026-12-29T10:00:00Z",
+ "floors": [
+  {
+   "id": "f1",
+   "name": "Begane grond",
+   "elevation": 0,
+   "height": 2.6
+  }
+ ],
+ "elements": [
+  {
+   "id": "w-noord",
+   "name": "w-noord",
+   "floorId": "f1",
+   "type": "wall",
+   "a": {
+    "x": 0,
+    "z": 0
+   },
+   "b": {
+    "x": 9,
+    "z": 0
+   },
+   "thickness": 0.2,
+   "height": 2.6,
+   "faces": {
+    "left": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    },
+    "right": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    }
+   }
+  },
+  {
+   "id": "w-oost",
+   "name": "w-oost",
+   "floorId": "f1",
+   "type": "wall",
+   "a": {
+    "x": 9,
+    "z": 0
+   },
+   "b": {
+    "x": 9,
+    "z": 4.6
+   },
+   "thickness": 0.2,
+   "height": 2.6,
+   "faces": {
+    "left": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    },
+    "right": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    }
+   }
+  },
+  {
+   "id": "w-zuid",
+   "name": "w-zuid",
+   "floorId": "f1",
+   "type": "wall",
+   "a": {
+    "x": 9,
+    "z": 4.6
+   },
+   "b": {
+    "x": 0,
+    "z": 4.6
+   },
+   "thickness": 0.2,
+   "height": 2.6,
+   "faces": {
+    "left": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    },
+    "right": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    }
+   }
+  },
+  {
+   "id": "w-west",
+   "name": "w-west",
+   "floorId": "f1",
+   "type": "wall",
+   "a": {
+    "x": 0,
+    "z": 4.6
+   },
+   "b": {
+    "x": 0,
+    "z": 0
+   },
+   "thickness": 0.2,
+   "height": 2.6,
+   "faces": {
+    "left": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    },
+    "right": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    }
+   }
+  },
+  {
+   "id": "w-binnen",
+   "name": "w-binnen",
+   "floorId": "f1",
+   "type": "wall",
+   "a": {
+    "x": 6,
+    "z": 0
+   },
+   "b": {
+    "x": 6,
+    "z": 4.6
+   },
+   "thickness": 0.1,
+   "height": 2.6,
+   "faces": {
+    "left": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    },
+    "right": {
+     "materialId": null,
+     "offsetU": 0,
+     "offsetV": 0,
+     "rotation": 0,
+     "stripStart": 0,
+     "continuous": false,
+     "muralX": 0,
+     "muralY": 0,
+     "muralScale": 1
+    }
+   }
+  },
+  {
+   "id": "o-raam1",
+   "name": "Raam woonkamer 1",
+   "floorId": "f1",
+   "type": "opening",
+   "wallId": "w-zuid",
+   "kind": "window",
+   "offset": 4.5,
+   "width": 1.6,
+   "height": 1.6,
+   "sill": 0.5,
+   "hingeAtEnd": false,
+   "opensToRight": false
+  },
+  {
+   "id": "o-raam2",
+   "name": "Raam woonkamer 2",
+   "floorId": "f1",
+   "type": "opening",
+   "wallId": "w-zuid",
+   "kind": "window",
+   "offset": 7.2,
+   "width": 1.6,
+   "height": 1.6,
+   "sill": 0.5,
+   "hingeAtEnd": false,
+   "opensToRight": false
+  },
+  {
+   "id": "o-raam3",
+   "name": "Raam keuken",
+   "floorId": "f1",
+   "type": "opening",
+   "wallId": "w-zuid",
+   "kind": "window",
+   "offset": 1.5,
+   "width": 1.2,
+   "height": 1.3,
+   "sill": 0.9,
+   "hingeAtEnd": false,
+   "opensToRight": false
+  },
+  {
+   "id": "o-raam4",
+   "name": "Raam west",
+   "floorId": "f1",
+   "type": "opening",
+   "wallId": "w-west",
+   "kind": "window",
+   "offset": 2.3,
+   "width": 1.2,
+   "height": 1.5,
+   "sill": 0.6,
+   "hingeAtEnd": false,
+   "opensToRight": false
+  },
+  {
+   "id": "o-deur",
+   "name": "Deur keuken",
+   "floorId": "f1",
+   "type": "opening",
+   "wallId": "w-binnen",
+   "kind": "door",
+   "offset": 1.0,
+   "width": 0.88,
+   "height": 2.1,
+   "sill": 0,
+   "hingeAtEnd": false,
+   "opensToRight": false
+  },
+  {
+   "id": "a-woon",
+   "name": "Woonkamer",
+   "floorId": "f1",
+   "type": "area",
+   "points": [
+    {
+     "x": 0.1,
+     "z": 0.1
+    },
+    {
+     "x": 5.95,
+     "z": 0.1
+    },
+    {
+     "x": 5.95,
+     "z": 4.5
+    },
+    {
+     "x": 0.1,
+     "z": 4.5
+    }
+   ],
+   "finish": {
+    "materialId": null,
+    "offsetU": 0,
+    "offsetV": 0,
+    "rotation": 0,
+    "stripStart": 0,
+    "continuous": false,
+    "muralX": 0,
+    "muralY": 0,
+    "muralScale": 1
+   }
+  },
+  {
+   "id": "a-keuken",
+   "name": "Keuken",
+   "floorId": "f1",
+   "type": "area",
+   "points": [
+    {
+     "x": 6.05,
+     "z": 0.1
+    },
+    {
+     "x": 8.9,
+     "z": 0.1
+    },
+    {
+     "x": 8.9,
+     "z": 4.5
+    },
+    {
+     "x": 6.05,
+     "z": 4.5
+    }
+   ],
+   "finish": {
+    "materialId": null,
+    "offsetU": 0,
+    "offsetV": 0,
+    "rotation": 0,
+    "stripStart": 0,
+    "continuous": false,
+    "muralX": 0,
+    "muralY": 0,
+    "muralScale": 1
+   }
+  }
+ ],
+ "underlays": [],
+ "assets": [],
+ "products": [],
+ "materials": [],
+ "lights": [
+  {
+   "id": "l-hang",
+   "name": "Hanglamp eettafel",
+   "floorId": "f1",
+   "position": {
+    "x": 4.2,
+    "z": 2.0
+   },
+   "elevation": 1.75,
+   "spec": {
+    "kind": "pendant",
+    "lumen": 800,
+    "kelvin": 2700,
+    "color": null,
+    "beamAngle": 120,
+    "pitch": -90,
+    "yaw": 0,
+    "castShadow": true,
+    "on": true,
+    "length": 0
+   },
+   "furnitureId": null
+  },
+  {
+   "id": "l-vloer",
+   "name": "Vloerlamp hoek",
+   "floorId": "f1",
+   "position": {
+    "x": 0.6,
+    "z": 0.7
+   },
+   "elevation": 1.5,
+   "spec": {
+    "kind": "floor",
+    "lumen": 700,
+    "kelvin": 2200,
+    "color": null,
+    "beamAngle": 120,
+    "pitch": -90,
+    "yaw": 0,
+    "castShadow": true,
+    "on": true,
+    "length": 0
+   },
+   "furnitureId": null
+  },
+  {
+   "id": "l-spot",
+   "name": "Spot keuken",
+   "floorId": "f1",
+   "position": {
+    "x": 7.5,
+    "z": 2.2
+   },
+   "elevation": 2.5,
+   "spec": {
+    "kind": "spot",
+    "lumen": 450,
+    "kelvin": 3000,
+    "color": null,
+    "beamAngle": 36,
+    "pitch": -90,
+    "yaw": 0,
+    "castShadow": true,
+    "on": true,
+    "length": 0
+   },
+   "furnitureId": null
+  }
+ ],
+ "cameras": [
+  {
+   "id": "cam-ramen",
+   "name": "Woonkamer naar de ramen",
+   "floorId": "f1",
+   "position": [
+    3.0,
+    1.45,
+    0.9
+   ],
+   "yaw": 180,
+   "pitch": -14,
+   "focalLength": 20,
+   "aspect": "16:9",
+   "verticalCorrection": true
+  },
+  {
+   "id": "cam-kast",
+   "name": "Woonkamer naar de keukenwand",
+   "floorId": "f1",
+   "position": [
+    1.5,
+    1.5,
+    3.4
+   ],
+   "yaw": 66,
+   "pitch": -8,
+   "focalLength": 20,
+   "aspect": "16:9",
+   "verticalCorrection": true
+  },
+  {
+   "id": "cam-overzicht",
+   "name": "Overzicht vanuit de hoek",
+   "floorId": "f1",
+   "position": [
+    0.45,
+    1.6,
+    4.15
+   ],
+   "yaw": 52,
+   "pitch": -12,
+   "focalLength": 18,
+   "aspect": "3:2",
+   "verticalCorrection": false
+  }
+ ],
+ "sun": {
+  "enabled": true,
+  "northAngle": 0,
+  "date": "2027-03-21",
+  "time": "14:00",
+  "latitude": 52.1,
+  "longitude": 5.1,
+  "sky": "sunny",
+  "strength": 1
+ },
+ "settings": {
+  "displayUnit": "cm",
+  "gridSize": 0.1,
+  "autosave": true,
+  "transitionProfiles": true
+ }
+}

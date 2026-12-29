@@ -1,0 +1,284 @@
+{
+ "asset": {
+  "generator": "glTF-Transform v4.5.1",
+  "version": "2.0"
+ },
+ "accessors": [
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 120,
+   "max": [
+    0.4000000059604645,
+    1.600000023841858,
+    0.20000000298023224
+   ],
+   "min": [
+    -0.4000000059604645,
+    0,
+    -0.20000000298023224
+   ],
+   "bufferView": 0,
+   "byteOffset": 0
+  },
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 120,
+   "bufferView": 0,
+   "byteOffset": 12
+  },
+  {
+   "type": "VEC2",
+   "componentType": 5126,
+   "count": 120,
+   "bufferView": 0,
+   "byteOffset": 24
+  },
+  {
+   "type": "SCALAR",
+   "componentType": 5125,
+   "count": 180,
+   "bufferView": 1,
+   "byteOffset": 0
+  },
+  {
+   "type": "SCALAR",
+   "componentType": 5125,
+   "count": 36,
+   "bufferView": 1,
+   "byteOffset": 720
+  },
+  {
+   "type": "SCALAR",
+   "componentType": 5125,
+   "count": 36,
+   "bufferView": 1,
+   "byteOffset": 864
+  },
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 24,
+   "max": [
+    0.3799999952316284,
+    1.5800000429153442,
+    0.1899999976158142
+   ],
+   "min": [
+    -0.3799999952316284,
+    0.019999999552965164,
+    0.18000000715255737
+   ],
+   "bufferView": 2,
+   "byteOffset": 0
+  },
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 24,
+   "bufferView": 2,
+   "byteOffset": 12
+  },
+  {
+   "type": "VEC2",
+   "componentType": 5126,
+   "count": 24,
+   "bufferView": 2,
+   "byteOffset": 24
+  },
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 24,
+   "max": [
+    0.3199999928474426,
+    0.8999999761581421,
+    0.20999999344348907
+   ],
+   "min": [
+    0.30000001192092896,
+    0.699999988079071,
+    0.1899999976158142
+   ],
+   "bufferView": 3,
+   "byteOffset": 0
+  },
+  {
+   "type": "VEC3",
+   "componentType": 5126,
+   "count": 24,
+   "bufferView": 3,
+   "byteOffset": 12
+  },
+  {
+   "type": "VEC2",
+   "componentType": 5126,
+   "count": 24,
+   "bufferView": 3,
+   "byteOffset": 24
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 3840,
+   "byteStride": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3840,
+   "byteLength": 1008,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4848,
+   "byteLength": 768,
+   "byteStride": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 5616,
+   "byteLength": 768,
+   "byteStride": 32,
+   "target": 34962
+  }
+ ],
+ "samplers": [
+  {
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "eiken",
+   "mimeType": "image/png",
+   "uri": "eiken.png"
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "vitrinekast.bin",
+   "byteLength": 6384
+  }
+ ],
+ "materials": [
+  {
+   "name": "Eiken",
+   "pbrMetallicRoughness": {
+    "roughnessFactor": 0.6,
+    "baseColorTexture": {
+     "index": 0,
+     "extensions": {
+      "KHR_texture_transform": {
+       "scale": [
+        2,
+        2
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "Glas",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.95,
+     0.97,
+     1,
+     1
+    ],
+    "roughnessFactor": 0.05,
+    "metallicFactor": 0
+   },
+   "extensions": {
+    "KHR_materials_ior": {
+     "ior": 1.5
+    },
+    "KHR_materials_transmission": {
+     "transmissionFactor": 1
+    }
+   }
+  },
+  {
+   "name": "Messing",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.85,
+     0.65,
+     0.3,
+     1
+    ],
+    "roughnessFactor": 0.25
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Vitrinekast",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "mode": 4,
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 6,
+      "NORMAL": 7,
+      "TEXCOORD_0": 8
+     },
+     "mode": 4,
+     "material": 1,
+     "indices": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 9,
+      "NORMAL": 10,
+      "TEXCOORD_0": 11
+     },
+     "mode": 4,
+     "material": 2,
+     "indices": 5
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Kast",
+   "mesh": 0
+  }
+ ],
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "scene": 0,
+ "extensionsUsed": [
+  "KHR_materials_ior",
+  "KHR_materials_transmission",
+  "KHR_texture_transform"
+ ]
+}

@@ -1,0 +1,4 @@
+{"id":1,"title":"Testbank Rondo 6-zits velvet bruin","handle":"testbank-rondo","vendor":"Testmerk","price":199900,
+"images":["//testwinkel.example/cdn/shop/files/rondo-1.jpg","//testwinkel.example/cdn/shop/files/rondo-2.jpg"],
+"variants":[{"id":11,"title":"Bruin melange","sku":"TR-6000-BR","barcode":"8700000000017","price":199900,"available":true},{"id":12,"title":"Zand melange","sku":"TR-6000-ZA","price":199900,"available":false}],
+"media":[],"description":"<p>Ronde bank in zachte velvet.</p>"}

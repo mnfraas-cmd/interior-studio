@@ -1,0 +1,1478 @@
+{
+ "id": 1,
+ "name": "Plattegrond begane grond",
+ "description": "",
+ "public": false,
+ "settings": {
+  "wallHeight": 258,
+  "useMetric": true,
+  "engineAutoDims": true
+ },
+ "floors": [
+  {
+   "id": 1,
+   "name": "Begane grond",
+   "level": 0,
+   "height": 258,
+   "cameras": [],
+   "designs": [
+    {
+     "id": 1,
+     "name": "Begane grond",
+     "settings": {
+      "engineAutoDims": true,
+      "minWallLength": 4
+     },
+     "walls": [
+      {
+       "a": {
+        "x": 92.0,
+        "y": 16.0
+       },
+       "b": {
+        "x": 666.5,
+        "y": 16.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 32,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.22715,
+         "width": 59.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          1
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.32985,
+         "width": 59.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          1
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.48912,
+         "width": 60.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          1
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.59356,
+         "width": 60.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          1
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.75544,
+         "width": 60.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          1
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.85988,
+         "width": 60.0,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 92.0,
+        "y": 456.0
+       },
+       "b": {
+        "x": 92.0,
+        "y": 16.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 32,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.6175,
+         "width": 104.5,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 456.0
+       },
+       "b": {
+        "x": 92.0,
+        "y": 456.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 32,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.49351,
+         "width": 38,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 586.3
+       },
+       "b": {
+        "x": 15.0,
+        "y": 456.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 30,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.49348,
+         "width": 98,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 940.0
+       },
+       "b": {
+        "x": 15.0,
+        "y": 586.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 30,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.61917,
+         "width": 92,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 15.0,
+        "y": 940.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 30,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.83006,
+         "width": 164.5,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 393.0,
+        "y": 1565.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.50714,
+         "width": 216.5,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 393.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 393.0,
+        "y": 1515.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 384.0,
+        "y": 1515.0
+       },
+       "b": {
+        "x": 393.0,
+        "y": 1515.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 393.0,
+        "y": 1515.0
+       },
+       "b": {
+        "x": 511.0,
+        "y": 1515.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.51695,
+         "width": 94,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 511.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 511.0,
+        "y": 1515.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 20,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 511.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 558.0,
+        "y": 1565.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 558.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 1565.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 676.5,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 1396.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 27,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 676.5,
+        "y": 1396.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 1226.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 27,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 676.5,
+        "y": 1226.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 857.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 27,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.57476,
+         "width": 124.5,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 666.5,
+        "y": 857.3
+       },
+       "b": {
+        "x": 676.5,
+        "y": 857.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28.5,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 666.5,
+        "y": 857.3
+       },
+       "b": {
+        "x": 666.5,
+        "y": 578.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 47,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.26244,
+         "width": 46,
+         "z": 130,
+         "z_height": 85,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 666.5,
+        "y": 578.0
+       },
+       "b": {
+        "x": 666.5,
+        "y": 16.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 47,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.35356,
+         "width": 119.5,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        },
+        {
+         "refid": "218",
+         "type": "window",
+         "t": 0.61566,
+         "width": 121,
+         "z": 85,
+         "z_height": 130,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 382.0,
+        "y": 857.3
+       },
+       "b": {
+        "x": 666.5,
+        "y": 857.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 28.5,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.20738,
+         "width": 90,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 382.0,
+        "y": 857.3
+       },
+       "b": {
+        "x": 382.0,
+        "y": 686.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 686.0
+       },
+       "b": {
+        "x": 382.0,
+        "y": 686.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 9,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 686.0
+       },
+       "b": {
+        "x": 286.0,
+        "y": 586.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 867.5
+       },
+       "b": {
+        "x": 286.0,
+        "y": 686.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "opening",
+         "t": 0.50138,
+         "width": 172,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 940.0
+       },
+       "b": {
+        "x": 286.0,
+        "y": 867.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 1102.0
+       },
+       "b": {
+        "x": 286.0,
+        "y": 940.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 867.5
+       },
+       "b": {
+        "x": 382.0,
+        "y": 867.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 382.0,
+        "y": 867.5
+       },
+       "b": {
+        "x": 382.0,
+        "y": 857.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 382.0,
+        "y": 1102.0
+       },
+       "b": {
+        "x": 382.0,
+        "y": 867.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 7,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.21194,
+         "width": 88.5,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          0
+         ]
+        },
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.7791,
+         "width": 91.5,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 1102.0
+       },
+       "b": {
+        "x": 382.0,
+        "y": 1102.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 11,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 940.0
+       },
+       "b": {
+        "x": 286.0,
+        "y": 940.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 11,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.81919,
+         "width": 87,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 15.0,
+        "y": 586.3
+       },
+       "b": {
+        "x": 286.0,
+        "y": 586.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 26.5,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.73063,
+         "width": 90,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 286.0,
+        "y": 586.3
+       },
+       "b": {
+        "x": 383.0,
+        "y": 586.3
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 26.5,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 383.0,
+        "y": 586.3
+       },
+       "b": {
+        "x": 383.0,
+        "y": 578.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 383.0,
+        "y": 578.0
+       },
+       "b": {
+        "x": 666.5,
+        "y": 578.0
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 384.0,
+        "y": 1515.0
+       },
+       "b": {
+        "x": 384.0,
+        "y": 1226.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      },
+      {
+       "a": {
+        "x": 384.0,
+        "y": 1226.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 1226.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.19385,
+         "width": 99.5,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 558.0,
+        "y": 1565.5
+       },
+       "b": {
+        "x": 558.0,
+        "y": 1396.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": [
+        {
+         "refid": "200",
+         "type": "door",
+         "t": 0.6787,
+         "width": 87.5,
+         "z": 0,
+         "z_height": 211,
+         "mirrored": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "a": {
+        "x": 558.0,
+        "y": 1396.5
+       },
+       "b": {
+        "x": 676.5,
+        "y": 1396.5
+       },
+       "az": {
+        "z": 0,
+        "h": 258
+       },
+       "bz": {
+        "z": 0,
+        "h": 258
+       },
+       "thickness": 10,
+       "balance": 0.5,
+       "decor": {
+        "left": null,
+        "right": null
+       },
+       "openings": []
+      }
+     ],
+     "areas": [],
+     "surfaces": [],
+     "items": [],
+     "labels": [
+      {
+       "x": 375.0,
+       "y": 281.5,
+       "text": "Woonkamer",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 170.0,
+       "y": 1231.5,
+       "text": "Eetkamer",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 500.0,
+       "y": 1121.5,
+       "text": "Keuken",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 130.0,
+       "y": 811.5,
+       "text": "Entree",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 500.0,
+       "y": 721.5,
+       "text": "Badkamer",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 525.0,
+       "y": 1326.5,
+       "text": "Hal",
+       "fontFamily": "arial",
+       "fontSize": 20,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 613.0,
+       "y": 1471.5,
+       "text": "Toilet",
+       "fontFamily": "arial",
+       "fontSize": 14,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 334.0,
+       "y": 1011.5,
+       "text": "Trap",
+       "fontFamily": "arial",
+       "fontSize": 14,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      },
+      {
+       "x": 334.0,
+       "y": 776.5,
+       "text": "Kast wm/cv",
+       "fontFamily": "arial",
+       "fontSize": 11,
+       "letterSpacing": 0,
+       "fontColor": "#000000",
+       "backgroundColor": "#ffffff",
+       "backgroundAlpha": 0,
+       "align": "center",
+       "rotation": 0
+      }
+     ],
+     "lines": [
+      {
+       "a": {
+        "x": 108.0,
+        "y": 472.0
+       },
+       "b": {
+        "x": 643.0,
+        "y": 472.0
+       },
+       "type": "dashed_line",
+       "color": "#6b7480",
+       "thickness": 1
+      },
+      {
+       "a": {
+        "x": 108.0,
+        "y": 440.0
+       },
+       "b": {
+        "x": 643.0,
+        "y": 440.0
+       },
+       "type": "dashed_line",
+       "color": "#6b7480",
+       "thickness": 1
+      }
+     ],
+     "dimensions": [],
+     "cameras": [],
+     "annotations": []
+    }
+   ]
+  }
+ ]
+}

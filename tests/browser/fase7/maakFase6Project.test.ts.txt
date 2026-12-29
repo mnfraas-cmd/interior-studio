@@ -1,0 +1,100 @@
+/**
+ * Bouwt met de code van FASE 6 een ingericht testproject (schema 5) als .istudio-pakket.
+ * Zo testen we in fase 7 echt het openen van een project uit de vorige fase.
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { it, expect } from 'vitest';
+import { newProduct } from './store/libraryStore';
+import { newMaterial } from './model/validateMaterial';
+import { defaultParams } from './model/parametric';
+import { validateProject } from './model/validate';
+import { buildPackage } from './persistence/fileExport';
+import type { FurnitureElement, Project } from './model/types';
+import type { Product } from './model/product';
+import type { Material } from './model/materials';
+
+const DIR = '/home/claude/interior-studio/tests/browser/';
+const F7 = DIR + 'fase7/';
+
+it('maakt testwoning_fase6_ingericht.istudio', async () => {
+  const base = JSON.parse(readFileSync(DIR + 'testwoning.json', 'utf8')) as Project;
+  const blobs = new Map<string, Blob>();
+  const assets: Project['assets'] = [];
+  const asset = (id: string, file: string, kind: 'image' = 'image') => {
+    const bytes = readFileSync(F7 + file);
+    blobs.set(id, new Blob([bytes], { type: 'image/jpeg' }));
+    assets.push({ id, kind, name: file, mimeType: 'image/jpeg', bytes: bytes.length });
+    return id;
+  };
+
+  const product = (id: string, name: string, cat: Product['category'], shape: Parameters<typeof defaultParams>[0], dims: [number, number, number], price: number | null, photo: string, extra: Partial<Product> = {}): Product => {
+    const p = newProduct(cat);
+    return {
+      ...p,
+      id,
+      name,
+      brand: 'Testmerk',
+      shop: 'Testwinkel',
+      url: `https://example.com/test/${id}`,
+      price,
+      width: dims[0],
+      depth: dims[1],
+      height: dims[2],
+      color: '',
+      model: { kind: 'parametric', shape, params: defaultParams(shape) },
+      modelSource: 'simplified',
+      photos: [{ assetId: asset(`asset-${id}`, photo), view: 'perspective', name: photo, mimeType: 'image/jpeg' }],
+      ...extra,
+    };
+  };
+  const products: Product[] = [
+    product('prod-bank', 'Testbank Lino 3-zits', 'seating', 'sofa', [2.2, 0.95, 0.82], 899, 'foto-sofa-b9a58c.jpg'),
+    product('prod-bank-blauw', 'Testbank Lino 3-zits blauw', 'seating', 'sofa', [2.4, 0.98, 0.84], 949, 'foto-sofa-41556e.jpg'),
+    product('prod-fauteuil', 'Testfauteuil Nora', 'seating', 'armchair', [0.82, 0.86, 0.9], 349, 'foto-chair-5f7a6a.jpg'),
+    product('prod-tafel', 'Testsalontafel Ovaal', 'tables', 'table', [1.2, 0.6, 0.42], 229, 'foto-table-a9774b.jpg'),
+    product('prod-kleed', 'Testvloerkleed Streep', 'rugs', 'rug', [2.0, 2.9, 0.01], 199, 'foto-rug-d9cdb8.jpg'),
+    // Bewust zonder prijs: mag in fase 7 nooit als gratis worden meegeteld.
+    product('prod-dressoir', 'Testdressoir Vik', 'storage', 'cabinet', [1.8, 0.45, 0.8], null, 'foto-cabinet-e8e2d6.jpg'),
+  ];
+
+  const mat = (id: string, cat: Material['category'], name: string, patch: Partial<Material>): Material => ({ ...newMaterial(cat, name), id, brand: 'Testmerk', shop: 'Testwinkel', url: `https://example.com/test/${id}`, ...patch });
+  const texture = (assetId: string, w: number, h: number, pw: number, ph: number) => ({ assetId, sourceAssetId: assetId, width: w, height: h, edits: { rotation: 0, flipH: false, flipV: false, crop: null, brightness: 0, contrast: 0, saturation: 0, hue: 0, levels: null, perspective: null, seamless: false } as never, pixelWidth: pw, pixelHeight: ph });
+  const pvc = mat('mat-pvc', 'vinyl', 'Test-PVC Eiken naturel', { price: 34.95, priceUnit: 'm2', packageSize: 2.2, sku: 'TP-1220-180', color: '#c7a57c' });
+  pvc.layout = { ...pvc.layout!, width: 0.18, length: 1.22, pattern: 'random', variants: [{ assetId: asset('asset-pvc', 'pvc-eiken-naturel.jpg'), name: 'plank 1', mimeType: 'image/jpeg' }] };
+  const lam = mat('mat-laminaat', 'wood', 'Test-laminaat Eiken grijs', { price: 24.95, priceUnit: 'm2', packageSize: 2.0, color: '#a49a8d' });
+  lam.layout = { ...lam.layout!, width: 0.18, length: 1.22, pattern: 'half', variants: [{ assetId: asset('asset-lam', 'laminaat-eiken-grijs.jpg'), name: 'plank 1', mimeType: 'image/jpeg' }] };
+  const behang = mat('mat-behang', 'wallpaper', 'Testbehang Blad', { price: 39.95, priceUnit: 'roll', color: '#e9e4d8', texture: texture(asset('asset-behang', 'behang-blad.jpg'), 0.53, 0.64, 530, 640) });
+  behang.wallpaper = { ...behang.wallpaper!, rollWidth: 0.53, rollLength: 10.05, patternRepeat: 0.64, match: 'straight' };
+  const verfWit = mat('mat-verf-wit', 'paint', 'Testverf Warm wit', { price: 18.5, priceUnit: 'liter', color: '#efe9de' });
+  verfWit.paint = { ...verfWit.paint!, coverage: 10, coats: 2 };
+  const verfGroen = mat('mat-verf-groen', 'paint', 'Testverf Saliegroen', { price: 21.0, priceUnit: 'liter', color: '#9caf98' });
+  verfGroen.paint = { ...verfGroen.paint!, coverage: 9, coats: 2 };
+  const materials = [pvc, lam, behang, verfWit, verfGroen];
+
+  const furn = (id: string, p: Product, x: number, z: number, rot: number): FurnitureElement => ({
+    id, type: 'furniture', name: p.name, floorId: 'f1', productId: p.id, position: { x, z }, elevation: 0, rotation: rot,
+    width: p.width!, depth: p.depth!, height: p.height!, sizeLocked: true, slotOverrides: {},
+  });
+  const elements = base.elements.map((e) => {
+    if (e.type === 'area' && e.id === 'a-woon') return { ...e, finish: { ...e.finish, materialId: 'mat-pvc' } };
+    if (e.type === 'wall' && e.id === 'w-binnen') return { ...e, faces: { left: { ...e.faces.left, materialId: 'mat-behang' }, right: { ...e.faces.right, materialId: 'mat-verf-wit' } } };
+    return e;
+  });
+  elements.push(
+    furn('f-bank', products[0], 2.6, 1.0, 0),
+    furn('f-fauteuil', products[2], 4.4, 2.0, -Math.PI / 2),
+    furn('f-tafel', products[3], 2.6, 2.1, 0),
+    furn('f-dressoir', products[5], 1.3, 4.2, Math.PI),
+  );
+  const raw: Project = { ...base, name: 'Testwoning fase 6 ingericht', elements, products, materials, assets };
+  const { project, errors, warnings } = validateProject(raw) as unknown as { project: Project; errors?: string[]; warnings: string[] };
+  expect(errors ?? []).toEqual([]);
+  expect(project.schemaVersion).toBe(5);
+  expect(project.elements.filter((e) => e.type === 'furniture')).toHaveLength(4);
+  console.log('waarschuwingen:', warnings);
+  const pkg = await buildPackage(project, async (id) => blobs.get(id) ?? null);
+  expect(pkg.missing).toEqual([]);
+  writeFileSync(DIR + 'testwoning_fase6_ingericht.istudio', pkg.data);
+  // Bibliotheek voor de test: dezelfde producten en materialen als bibliotheekpakket is niet nodig;
+  // ze zitten in het project en de app kan ze vandaar in de bibliotheek zetten.
+});

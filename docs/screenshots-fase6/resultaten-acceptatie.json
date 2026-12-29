@@ -1,0 +1,90 @@
+[
+ {
+  "test": "2. PVC: nerfrichting herkend (staal 6° scheef gefotografeerd) en rechtgezet",
+  "ok": true
+ },
+ {
+  "test": "2. PVC: randen weggesneden, 4 plankvariaties, benadering en voorbeeldschaal gemeld",
+  "ok": true
+ },
+ {
+  "test": "3. Toepassen: hele verdieping gekozen, geen overgang nodig bij dezelfde vloer",
+  "ok": true
+ },
+ {
+  "test": "3. PVC gelegd in 2 ruimtes met doorlopend patroon",
+  "ok": true
+ },
+ {
+  "test": "4. Behang: afbeelding met 2 rapporten herkend, uitsnede van één rapport voorgesteld",
+  "ok": true
+ },
+ {
+  "test": "4. Behang: geen vervormingswaarschuwing bij de voorgestelde uitsnede",
+  "ok": true
+ },
+ {
+  "test": "4. Behang: één rapport 53 × 64 cm, rol 53 cm, verspringend",
+  "ok": true
+ },
+ {
+  "test": "4. Behang aangebracht op een wandzijde",
+  "ok": true
+ },
+ {
+  "test": "6. Zonvlekken op de vloer: duidelijk licht/schaduw-contrast (zon alleen door de ramen)",
+  "ok": true
+ },
+ {
+  "test": "6. Zon achter de muur (noorden gedraaid): geen zonvlekken, dus geen licht door muren of plafond",
+  "ok": true
+ },
+ {
+  "test": "7. Avond: zon onder de horizon, lampen 2200–2700 K geven warm licht (rood > blauw)",
+  "ok": true
+ },
+ {
+  "test": "8. Camera heropend: zelfde beeld als eerst, ander beeld dan de vrije weergave",
+  "ok": true
+ },
+ {
+  "test": "8. Rondlopen: 6 s vooruit lopen stopt bij de muur (blijft binnen de woonkamer)",
+  "ok": true
+ },
+ {
+  "test": "5. Maatwerkkast rondom de deur ontworpen in eikenfineer en tegen de muur geplaatst",
+  "ok": true
+ },
+ {
+  "test": "5. Kast toont houttextuur (bruin, met nerfvariatie)",
+  "ok": true
+ },
+ {
+  "test": "Lamp uit de bibliotheek gekoppeld aan een werkend licht (soort herkend: tafellamp)",
+  "ok": true
+ },
+ {
+  "test": "9. Render 2560 × 1440 als PNG met voortgang, opgeslagen als bestand",
+  "ok": true
+ },
+ {
+  "test": "9. Een lange render (4K, 256 samples) is te annuleren",
+  "ok": true
+ },
+ {
+  "test": "10. Export bevat lampen, camera's, daglicht, materialen en hun bestanden",
+  "ok": true
+ },
+ {
+  "test": "10. Na importeren: 4 lampen terug (ook de gekoppelde), camera opnieuw te openen",
+  "ok": true
+ },
+ {
+  "test": "10. Zelfde beeld na importeren (kast, hout, behang, vloer, licht)",
+  "ok": true
+ },
+ {
+  "test": "geen paginafouten",
+  "ok": true
+ }
+]

@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "stap": "Ontwerper: 5 acties ontvangen en gecontroleerd",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "stap": "Ontwerper: dressoir in de draaicirkel van de deur geweigerd",
+      "ok": true,
+      "detail": "Testdressoir Vik verplaatsen\nDressoir naast de deur (staat in de draaicirkel: moet worden geweigerd)\nNiet mogelijk: Testdressoir Vik Testdressoir Vik staat voor een opening in w-binnen.\nNiet mogelijk: Testdressoir Vik steekt buiten de ruimte\nNiet mogelijk: Testdressoir Vik staat in de draaicirkel va"
+    },
+    {
+      "stap": "Ontwerper: muur verwijderen geweigerd",
+      "ok": true,
+      "detail": "w-noord verwijderen\nMuur weghalen (mag nooit: moet worden geweigerd)\nNiet mogelijk: De AI mag alleen meubels en producten aanpassen, geen muren, deuren of ramen."
+    },
+    {
+      "stap": "Ontwerper: fauteuil verplaatsen en vloer wijzigen toegestaan",
+      "ok": true,
+      "detail": "Testfauteuil Nora verplaatsen\nLeeshoek bij het raam, met zicht op de kamer | Test-laminaat Eiken grijs op vloer\nRustiger, koeler vloerbeeld"
+    },
+    {
+      "stap": "Goedgekeurd voorstel is een nieuwe variant",
+      "ok": true,
+      "detail": "Hoofdontwerp\nAI: Leeshoek en rustiger vloer\nVarianten beheren…\nBouwen\nInrichten\nMaterialen\nVerlichting\nVisualiseren\nProd"
+    },
+    {
+      "stap": "Nieuwe variant: fauteuil verplaatst, vloer is laminaat, bank (vergrendeld) en dressoir op hun plek",
+      "ok": true,
+      "detail": "AI: Leeshoek en rustiger vloer"
+    },
+    {
+      "stap": "Origineel “Hoofdontwerp” ongewijzigd",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "Muur w-noord bestaat nog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "Shopper: alleen het bestaande product getoond (1 van 2)",
+      "ok": true,
+      "detail": "['Testbank Rondo 6-zits velvet bruin\\nTestwinkel\\n320 × 176 × 74 cm · Velvet, 100% polyester · Bruin melange\\n€ 1999\\nBruine velvet, ronde vorm\\nControleren en toevoegen\\nWinkel']"
+    },
+    {
+      "stap": "Shopper: niet-bestaande link apart gemeld",
+      "ok": true,
+      "detail": "Niet bestaand product: pagina niet bereikbaar (lokale proxy: niet beschikbaar · rechtstreeks: geblokkeerd door de browser of webshop)"
+    },
+    {
+      "stap": "Shopper → Product Studio opent met de link en haalt de gegevens op",
+      "ok": true,
+      "detail": "Testbank Rondo 6-zits velvet bruin on Testmerk on TR-6000-BR on 8700000000017 on 320 on 176 on 74 on Velvet, 100% polyes"
+    },
+    {
+      "stap": "Assistent beantwoordt de vraag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "stap": "Geen fouten in de pagina",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": []
+}

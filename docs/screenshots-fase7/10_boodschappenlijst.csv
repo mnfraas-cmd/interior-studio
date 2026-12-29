@@ -1,0 +1,8 @@
+﻿"Leverancier";"Product";"Details";"Ruimte";"Aantal";"Eenheid";"Prijs per eenheid";"Totaal";"Status";"Afgevinkt";"Leverdatum";"Link";"Opmerkingen"
+"Testwinkel";"Testbank Lino 3-zits";"Testmerk";"Woonkamer";"1";"st.";"899,00";"899,00";"Nog te bestellen";"nee";"";"https://example.com/test/prod-bank";""
+"Testwinkel";"Testdressoir Vik";"Testmerk";"Woonkamer";"1";"st.";"";"";"Nog te bestellen";"nee";"";"https://example.com/test/prod-dressoir";""
+"Testwinkel";"Testfauteuil Nora";"Testmerk";"Woonkamer";"1";"st.";"349,00";"349,00";"Besteld";"ja";"2027-02-15";"https://example.com/test/prod-fauteuil";""
+"Testwinkel";"Testsalontafel Ovaal";"Testmerk";"Woonkamer";"1";"st.";"229,00";"229,00";"Nog te bestellen";"nee";"";"https://example.com/test/prod-tafel";""
+"Testwinkel";"Testbehang Blad";"Testmerk · Woonkamer: Wand (w-binnen · linkerzijde)";"Woonkamer";"3";"rol";"39,95";"119,85";"Nog te bestellen";"nee";"";"https://example.com/test/mat-behang";""
+"Testwinkel";"Test-PVC Eiken naturel";"Testmerk · art. TP-1220-180 · Woonkamer: Vloer";"Woonkamer";"13";"verp.";"76,89";"999,57";"Nog te bestellen";"nee";"";"https://example.com/test/mat-pvc";""
+"Testwinkel";"Testverf Warm wit";"Testmerk · Keuken: Wand (w-binnen · rechterzijde)";"Keuken";"2,1";"liter";"18,50";"38,85";"Nog te bestellen";"nee";"";"https://example.com/test/mat-verf-wit";""

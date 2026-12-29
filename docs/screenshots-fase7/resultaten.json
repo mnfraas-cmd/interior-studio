@@ -1,0 +1,182 @@
+[
+ {
+  "test": "1. Project uit fase 6 (schema 5) geopend en gemigreerd naar één variant “Hoofdontwerp”",
+  "ok": true,
+  "detail": "schema 5, 1 variant"
+ },
+ {
+  "test": "   Producten uit het project staan in de productbibliotheek",
+  "ok": true,
+  "detail": "6 producten"
+ },
+ {
+  "test": "2. Drie varianten: Hoofdontwerp, Variant B Licht en Variant C Warm",
+  "ok": true,
+  "detail": "['Hoofdontwerp', 'Variant B Licht', 'Variant C Warm']"
+ },
+ {
+  "test": "3. Variant B: bank vervangen door alternatief met eigen maten (240 cm), passing gecontroleerd",
+  "ok": true,
+  "detail": "Nu |  | Testbank Lino 3-zits · 220 × 95 × 82 cm · € 899,00 |  | Plaatsing | Achterkant op dezelfde plek (tegen de muur) | Midden op dezelfde plek | Oriëntatie b"
+ },
+ {
+  "test": "3. Variant C: raambekleding toegevoegd aan raam woonkamer 1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "4. Meubels per variant onafhankelijk (vervangen in B en verwijderen in C raken het Hoofdontwerp niet)",
+  "ok": true,
+  "detail": "A True · B True · C True"
+ },
+ {
+  "test": "4. Vloeren, behang en kleuren per variant onafhankelijk",
+  "ok": true,
+  "detail": "Hoofdontwerp: Testbehang Blad Woonkamer: Wand (w-binnen · linkerzijde) (9,6 m²) Testwinkel  productpagina Test-PVC Eiken naturel Woonkamer: Vloer (25,7 m²) Testwinkel  productpagina Testverf Warm wit Keuken: Wand (w-binnen · rechterzijde) (9,6 m²) Testwinkel  productpagina || Variant B Licht: Test-laminaat Eiken grijs Woonkamer: Vloer (25,7 m²) Testwinkel  productpagina Testverf Saliegroen Woonkamer: Wand (w-binnen · linkerzijde) (9,6 m²) Testwinkel  productpagina Testverf Warm wit Keuken: Wand (w-binnen · rechterzijde) (9,6 m²) Testwinkel  productpagina || Variant C Warm: Testbehang Blad Woonkamer: Wand (w-binnen · linkerzijde) (9,6 m²) · Keuken: Wand (w-binnen · rechterzijde) (9,6 m²) Testwinkel  productpagina Test-PVC Eiken naturel Woonkamer: Vloer (25,7 m²) Testwinkel  productpagina"
+ },
+ {
+  "test": "   Render opgeslagen in het project (bij variant B)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "5. Twee varianten naast elkaar vanuit dezelfde camera; de beelden verschillen (andere vloer, wand en bank)",
+  "ok": true,
+  "detail": "gem. verschil 5.9"
+ },
+ {
+  "test": "5. Totale kosten per variant naast elkaar",
+  "ok": true,
+  "detail": "€ 2.899 verwacht incl. onvoorzien · 1 zonder prijs Meubels € 1.477 Vloeren € 1.000 Behang € 120 Wandafwerking € 39 | € 2.545 verwacht incl. onvoorzien · 1 zonder prijs Meubels € 1.527 Vloeren € 699 Wandafwerking € 88"
+ },
+ {
+  "test": "5. Voor/na-weergave met versleepbare scheidingslijn",
+  "ok": true,
+  "detail": "lijn op 30%"
+ },
+ {
+  "test": "6. Moodboard gemaakt uit productbibliotheek en materialen, automatisch ingedeeld",
+  "ok": true,
+  "detail": "7 items"
+ },
+ {
+  "test": "7. Kleurpalet gemeten uit de afbeeldingen en als stalen op het bord gezet",
+  "ok": true,
+  "detail": "6 kleuren, 6 stalen erbij"
+ },
+ {
+  "test": "6. Moodboard geëxporteerd als PNG",
+  "ok": true,
+  "detail": "(3174, 2246)"
+ },
+ {
+  "test": "7. Materiaal- en kleurpalet van de variant: stalen met HEX/RGB uit de texturen; geen verzonnen RAL/NCS",
+  "ok": true,
+  "detail": "8 kleuren"
+ },
+ {
+  "test": "8. Productoverzicht met foto, merk, maten, ruimte, prijs; product zonder prijs gemarkeerd",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "8. Budget: product zonder prijs apart getoond en niet als € 0 meegeteld",
+  "ok": true,
+  "detail": "Totaalbudget | € 6.000 | Verwachte kosten | € 2.899 | € 2.635 + 10% onvoorzien | Resterend budget | € 3.101 | Al uitgegeven | € 0 | besteld, geleverd of betaald | Nog te besteden | € 2.899 | Zonder pr"
+ },
+ {
+  "test": "9. Behang: 3 rollen (banen op rapport, 3 banen per rol) × € 39,95 = € 119,85",
+  "ok": true,
+  "detail": "(3.0, 'rol', '€ 119,85\\n€ 39,95 / rol')"
+ },
+ {
+  "test": "9. PVC wild verband: 126 planken (25,74 m² + 7 % snijverlies) = 13 verpakkingen van 2,2 m², prijs = verpakkingen × 2,2 m² × € 34,95",
+  "ok": true,
+  "detail": "13.0 pakken, € 999,57"
+ },
+ {
+  "test": "9. Meubel: aantal × stukprijs",
+  "ok": true,
+  "detail": "(1.0, 'st.', '€ 899,00\\n€ 899,00 / st.')"
+ },
+ {
+  "test": "9. Dressoir zonder prijs: ‘prijs onbekend’, telt niet als € 0",
+  "ok": true,
+  "detail": "(1.0, 'st.', 'prijs onbekend')"
+ },
+ {
+  "test": "10. Boodschappenlijst gegroepeerd per leverancier; status, leverdatum en afvinken opgeslagen; CSV-export",
+  "ok": true,
+  "detail": "['Testwinkel', 'Testfauteuil Nora', 'Testmerk', 'Woonkamer', '1', 'st.', '349,00', '349,00', 'Besteld', 'ja', '2027-02-15', 'https://example.com/test/prod-fauteuil', '']"
+ },
+ {
+  "test": "10. Boodschappenlijst als PDF",
+  "ok": true,
+  "detail": "5995"
+ },
+ {
+  "test": "11. Interieurplan-PDF (A4 liggend) met alle gekozen onderdelen, uit echte gegevens",
+  "ok": true,
+  "detail": "17 pagina's, 842×595 pt, ontbreekt: []"
+ },
+ {
+  "test": "11. Geen verzonnen prijs voor het dressoir in de PDF",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "12. Project opgeslagen, geëxporteerd en opnieuw geopend",
+  "ok": true,
+  "detail": "['Hoofdontwerp', 'Variant B Licht', 'Variant C Warm']"
+ },
+ {
+  "test": "13. Varianten met eigen vloeren en meubels behouden",
+  "ok": true,
+  "detail": "vloer {'Hoofdontwerp': 'mat-pvc', 'Variant B Licht': 'mat-laminaat', 'Variant C Warm': 'mat-pvc'} · meubels B ['Testbank Lino 3-zits blauw', 'Testdressoir Vik', 'Testfauteuil Nora', 'Testsalontafel Ovaal']"
+ },
+ {
+  "test": "13. Moodboard met afbeeldingen (bestanden in het pakket) behouden",
+  "ok": true,
+  "detail": "13 items"
+ },
+ {
+  "test": "13. Bestelstatus, leverdatum en afvinken behouden",
+  "ok": true,
+  "detail": "['p:prod-fauteuil:1n1yq1']"
+ },
+ {
+  "test": "13. Budget (totaal € 6.000, onvoorzien 10 %) behouden",
+  "ok": true,
+  "detail": "6000"
+ },
+ {
+  "test": "13. Opgeslagen render met bestand behouden",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "13. Camera's per variant behouden",
+  "ok": true,
+  "detail": "{'Hoofdontwerp': 3, 'Variant B Licht': 3, 'Variant C Warm': 3}"
+ },
+ {
+  "test": "13. Raambekleding alleen in variant C",
+  "ok": true,
+  "detail": "C 1, A 0"
+ },
+ {
+  "test": "13. Schema 6 en materialen/producten in het pakket",
+  "ok": true,
+  "detail": "6"
+ },
+ {
+  "test": "13. Moodboard zichtbaar na heropenen",
+  "ok": true,
+  "detail": "1"
+ },
+ {
+  "test": "   Geen JavaScript-fouten",
+  "ok": true,
+  "detail": "[]"
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "title": "Leeshoek en rustiger vloer",
+  "summary": "De fauteuil komt in de hoek bij het raam als leeshoek, de salontafel draait mee met de bank en de vloer wordt het grijze laminaat voor een rustiger geheel. TESTVOORSTEL van de nagebootste dienst: bevat bewust ook acties die de controle moet tegenhouden.",
+  "actions": [
+    { "type": "move", "elementId": "f-fauteuil", "x": 5.3, "z": 3.2, "rotationDeg": 270, "reason": "Leeshoek bij het raam, met zicht op de kamer" },
+    { "type": "move", "elementId": "f-dressoir", "x": 5.4, "z": 1.0, "rotationDeg": 270, "reason": "Dressoir naast de deur (staat in de draaicirkel: moet worden geweigerd)" },
+    { "type": "rotate", "elementId": "f-tafel", "rotationDeg": 90, "reason": "Tafel in de lengte van de zithoek" },
+    { "type": "set_material", "target": { "kind": "floor", "areaId": "a-woon" }, "materialId": "mat-laminaat", "reason": "Rustiger, koeler vloerbeeld" },
+    { "type": "remove", "elementId": "w-noord", "reason": "Muur weghalen (mag nooit: moet worden geweigerd)" }
+  ],
+  "notes": ["Er staat geen leeslamp in je bibliotheek; voeg er een toe voor de leeshoek."]
+}
