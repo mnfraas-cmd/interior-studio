@@ -62,6 +62,11 @@ Typecontrole (`npx tsc -b`) is foutloos.
 
 - **Bovenbalk op 1440 px.** In fase7_scenario raakte de navigatie onder de variantkeuze door de extra knop. De navigatie houdt nu altijd zijn ruimte en de naam en variant worden smaller. Daarna slaagde fase7_scenario weer.
 
-## Nog te doen na het online zetten
+## Live op Railway (29 december 2026)
 
-Dezelfde controles worden na het online zetten nog eens doorlopen op de live URL in Chrome. Dit document wordt dan aangevuld.
+- Vaste URL: https://interior-studio-production-6e509bbe.up.railway.app
+- `/healthz` geeft `{"ok":true,"version":"0.9.0"}`.
+- De eigenaar heeft het account aangemaakt met de installatiecode en de app werkt online.
+- Gevonden bij het online zetten en opgelost:
+  - Railway installeerde geen ontwikkelgereedschap. Het bouwgereedschap is nu een gewone dependency en er is een aparte `build:online` zonder testtypes.
+  - Met een te korte `APP_SECRET` weigert de server te starten (502). Dat is zo bedoeld; de waarde is verlengd.
