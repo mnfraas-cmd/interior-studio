@@ -11,11 +11,17 @@
     "typecheck": "tsc -b --noEmit",
     "serve": "npm run build && node serve.mjs",
     "start": "node server.mjs",
-    "build:server-check": "node --check server.mjs"
+    "build:server-check": "node --check server.mjs",
+    "build:online": "vite build"
   },
   "dependencies": {
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.7.0",
     "aws4fetch": "^1.0.20",
     "fflate": "^0.8.2",
     "idb": "^8.0.4",
@@ -26,18 +32,13 @@
     "react-dom": "^18.3.1",
     "three": "^0.170.0",
     "three-gpu-pathtracer": "^0.0.23",
+    "typescript": "5.6",
+    "vite": "^5.4.21",
     "zustand": "^5.1.1"
   },
   "devDependencies": {
-    "@types/node": "^22.20.8",
-    "@types/react": "^18.3.33",
-    "@types/react-dom": "^18.3.7",
-    "@types/three": "^0.170.0",
-    "@vitejs/plugin-react": "^4.7.0",
     "fake-indexeddb": "^6.2.9",
     "jsdom": "^25.0.1",
-    "typescript": "5.6",
-    "vite": "^5.4.21",
     "vitest": "^2.1.9"
   },
   "engines": {

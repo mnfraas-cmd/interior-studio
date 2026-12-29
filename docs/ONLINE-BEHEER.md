@@ -16,7 +16,7 @@ Het zware 3D-werk, de path tracing en het renderen draaien in je eigen browser, 
 Dit doe je één keer. Het kost ongeveer een kwartier.
 
 1. **Broncode op GitHub.** De code staat in een privé repository op je GitHub-account (bijvoorbeeld `interior-studio`).
-2. **Railway-project maken.** Ga naar [railway.com](https://railway.com), log in met GitHub en kies **New Project → Deploy from GitHub repo**. Kies de repository `interior-studio`. Railway leest `railway.json` en bouwt de app zelf (`npm ci --include=dev && npm run build`, daarna `npm start`).
+2. **Railway-project maken.** Ga naar [railway.com](https://railway.com), log in met GitHub en kies **New Project → Deploy from GitHub repo**. Kies de repository `interior-studio`. Railway leest `railway.json` en bouwt de app zelf (`npm ci`, `npm run build:online`, daarna `npm start`).
 3. **Bucket toevoegen.** Kies in het project **+ Create → Bucket**. De naam maakt niet uit.
 4. **Bucket koppelen aan de service.** Open de service → **Variables** → **Add reference** en kies de bucket. Zet deze vijf variabelen erin: `BUCKET`, `ENDPOINT`, `REGION`, `ACCESS_KEY_ID` en `SECRET_ACCESS_KEY`.
 5. **Eigen geheimen toevoegen.** Zet bij dezelfde service ook deze variabelen:
