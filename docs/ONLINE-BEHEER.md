@@ -45,7 +45,7 @@ Dit doe je één keer. Het kost ongeveer een kwartier.
 3. Open de online versie en log in.
 4. Kies **Account, opslag en back-up → Back-up terugzetten** en selecteer het bestand.
 
-Losse projecten kun je ook overzetten met **Project importeren** (`.istudio`).
+Losse projecten kun je ook overzetten met **Openen** (`.istudio`).
 
 AI-sleutels gaan nooit mee in een back-up of export. Vul ze online opnieuw in via **AI-instellingen**.
 

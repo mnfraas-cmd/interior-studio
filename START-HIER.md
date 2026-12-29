@@ -28,6 +28,7 @@ Voor het online zetten van wijzigingen moet GitHub gekoppeld zijn in claude.ai: 
 
 | Bestand | Inhoud |
 |---|---|
+| `docs/GEBRUIKERSHANDLEIDING.md` | Hoe het programma werkt: alle onderdelen, sneltoetsen, problemen |
 | `docs/ONLINE-BEHEER.md` | Online zetten, inloggen, beheer, updates, variabelen, problemen oplossen |
 | `docs/BACKUP-EN-HERSTEL.md` | Back-ups, versiegeschiedenis, prullenbak, noodherstel |
 | `docs/KOSTEN-HOSTING.md` | Kosten (€ 0 op het gratis plan) en limieten |

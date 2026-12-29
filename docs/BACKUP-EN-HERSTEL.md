@@ -32,7 +32,7 @@ Een back-up terugzetten werkt ook in de lokale versie (artifact of computer). Zo
 ## Eén project
 
 - **Exporteren:** Project → **Exporteren (.istudio)**. Het bestand bevat het project met al zijn bestanden.
-- **Importeren:** **Project importeren** en kies het `.istudio`-bestand.
+- **Importeren:** **Openen** en kies het `.istudio`-bestand.
 
 ## Noodherstel: alles opnieuw opbouwen
 
